@@ -1,0 +1,66 @@
+cff-version: 1.2.0
+message: If you use LinksCluster in your research, please cite the following paper.
+title: 'LinksCluster: Links High-Dimensional Online Clustering Method'
+version: 0.1.0
+license: Apache-2.0
+repository-code: https://github.com/wq2012/LinksCluster
+url: https://arxiv.org/abs/1801.10123
+authors:
+- &id001
+  family-names: Wang
+  given-names: Quan
+  email: quanw@google.com
+  orcid: https://orcid.org/0000-0001-5483-0243
+keywords:
+- online clustering
+- speaker diarization
+- streaming clustering
+- hypersphere
+preferred-citation:
+  type: conference-paper
+  title: 'Links: A High-Dimensional Online Clustering Method'
+  authors:
+  - family-names: Mansfield
+    given-names: Philip Andrew
+  - *id001
+  - family-names: Downey
+    given-names: Carlton
+  - family-names: Wan
+    given-names: Li
+  - family-names: Lopez Moreno
+    given-names: Ignacio
+  collection-title: 2018 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)
+  publisher:
+    name: IEEE
+  start: 2626
+  end: 2630
+  year: 2018
+  url: https://arxiv.org/abs/1801.10123
+  identifiers:
+  - type: other
+    value: arXiv:1801.10123
+    description: arXiv e-print
+references:
+- type: conference-paper
+  title: Speaker Diarization with LSTM
+  authors:
+  - *id001
+  - family-names: Downey
+    given-names: Carlton
+  - family-names: Wan
+    given-names: Li
+  - family-names: Mansfield
+    given-names: Philip Andrew
+  - family-names: Lopez Moreno
+    given-names: Ignacio
+  collection-title: 2018 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)
+  publisher:
+    name: IEEE
+  start: 5239
+  end: 5243
+  year: 2018
+  url: https://arxiv.org/abs/1710.10468
+  identifiers:
+  - type: other
+    value: arXiv:1710.10468
+    description: arXiv e-print
